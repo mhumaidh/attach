@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battle for Triton</title>
+<link rel="stylesheet" href="sea.css">
+<canvas id="sea" aria-hidden="true"></canvas>
+<header><button id="back" hidden>Leave</button><button id="help">?　How to play</button></header>
+<main id="app"></main>
+<dialog id="rules">
+<h2>How to play</h2>
+<p>Race to the lighthouse on space 24 or sink the rival ship. Both ships start with 12 hull points. Gold sails first.</p>
+<p>Roll to move 1–4 spaces. Choose a weapon and press Fire or Space to stop the marker. A hit ends your turn, and so does a miss.</p>
+<p><b>Water Pistol · Water Cannon · Laser Beam</b><br>Hit the gold zone for 2, 3 or 4 damage. More power means faster aim.</p>
+<p><b>Homing Crow</b><br>Avoid the wide red zone for 5 damage.</p>
+<p><b>Tentacle</b><br>Stop near the center to pull your rival back up to 3 spaces.</p>
+<p>Online play uses a direct PeerJS connection. Only share your code with someone you trust. Both players must keep the game open. Refreshing ends the match.</p>
+<form method="dialog"><button class="primary">Got it</button></form>
+</dialog>
+<script src="art.js"></script>
+<script src="engine.js"></script>
+<script src="play.js"></script>
+</html>
